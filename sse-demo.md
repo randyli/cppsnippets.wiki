@@ -23,3 +23,8 @@ int main(int argc, char **argv)
     return 0;
 }
 ```
+
+```
+g++ -O2 -msse2 --std=c++14 sse.cpp -o sse
+./sse
+```
