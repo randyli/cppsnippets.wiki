@@ -8,6 +8,7 @@ Q1: Assume your assembly language includes ONLY the following instructions:
 Task: A and B registers hold non-negative values. The program should calculate the value of |A-B| and locate the result in C.
  In addition, the language holds registers C,D,...,Z, which you can assume are initialized at program start to zero.
 
+```
 answer:  
 // save the A B first
 
@@ -41,4 +42,6 @@ DECA:
 T2:
   dec G
   jnz DECB
-  
+ ```
+
+Q2 :The performance of a program is slower than the same program before the backend of the compiler has changed. What direction would you look into this issue and solve it?
