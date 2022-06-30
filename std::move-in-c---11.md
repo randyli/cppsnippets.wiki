@@ -42,3 +42,8 @@ for(int i = 0; i < aLenght; ++i) {
   // Any use of result variable after the move is undefined behavior.
 }
 ```
+
+
+std::move is actually just a request to move and if the type of the object has not a move constructor/assign-operator defined or generated the move operation will fall back to a copy.
+
+
